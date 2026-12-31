@@ -1,0 +1,14 @@
+*.crdownload
+*.zip
+*.rar
+*.asv
+*.tmp
+~$*
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/
+dataset/
+project/results/
+project/ClassifiedImages/
